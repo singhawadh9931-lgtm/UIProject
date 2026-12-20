@@ -1,0 +1,26 @@
+{
+  "projectName": "Saranya Swarovski",
+  "location": "Kadugodi, Whitefield, Bengaluru",
+  "projectArea": "1.61 Acres",
+  "totalUnits": 129,
+  "elevation": "G+8 Floors",
+  "possession": "June 2027",
+  "rera": "PRM/KA/RERA/1251/446/PR/210524/006932",
+  "configurations": [
+    {
+      "type": "2 BHK",
+      "area": "1340 sq.ft.",
+      "price": "₹1.41 Cr. Onwards"
+    },
+    {
+      "type": "2.5 BHK",
+      "area": "1390 - 1595 sq.ft.",
+      "price": "₹1.46 Cr. Onwards"
+    },
+    {
+      "type": "3 BHK",
+      "area": "1540 - 1855 sq.ft.",
+      "price": "₹1.62 Cr. Onwards"
+    }
+  ]
+}
